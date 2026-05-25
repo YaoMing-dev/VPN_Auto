@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f4f5f0;
+  --foreground: #17231e;
+  --muted: #65736e;
+  --card: #fffefa;
+  --border: #dee4db;
+  --primary: #126747;
+  --primary-dark: #0c4a33;
+  --danger: #b53a34;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+input,
+select {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 0.65rem;
+  padding: 0.62rem 0.75rem;
+  width: 100%;
+}

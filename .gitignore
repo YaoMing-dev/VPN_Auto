@@ -1,0 +1,4 @@
+.remember/
+/backend/.env
+/manualsetup.txt
+/*.ovpn
